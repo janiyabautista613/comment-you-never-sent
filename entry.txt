@@ -1,0 +1,1 @@
+You renamed the variable to `data2`, deleted the tests that caught the bug, called it a refactor, and now I have to approve it with a straight face.
